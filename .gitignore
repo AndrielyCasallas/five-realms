@@ -1,0 +1,13 @@
+# Enlace al tema activo (lo crea theme-switch en cada máquina)
+config/themes/current
+
+# Backups y basura
+*.bak
+*.bak-*
+*.tmp
+*~
+.DS_Store
+__pycache__/
+
+# Neovim: estado local
+config/nvim/lazy-lock.json.bak

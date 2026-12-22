@@ -1,0 +1,91 @@
+#!/usr/bin/env bash
+# ──────────────────────────────────────────────────────────────
+#  theme-switch — cambia el tema COMPLETO del escritorio
+#  kitty · fastfetch · waybar · rofi · bordes de Hyprland · fondo
+#
+#  theme-switch            → abre el selector en rofi
+#  theme-switch <tema>     → aplica ese tema
+#  theme-switch --restore  → re-aplica el tema actual (al iniciar sesión)
+#  theme-switch --next     → pasa al siguiente tema
+#  theme-switch --list     → lista los temas
+# ──────────────────────────────────────────────────────────────
+set -euo pipefail
+
+THEMES="${XDG_CONFIG_HOME:-$HOME/.config}/themes"
+CURRENT="$THEMES/current"
+DEFAULT_THEME="alucard"
+
+list_themes() {
+    for d in "$THEMES"/*/; do
+        d="${d%/}"; n="${d##*/}"
+        [[ "$n" == "current" || ! -f "$d/theme.sh" ]] && continue
+        echo "$n"
+    done
+}
+
+current_name() { [[ -L "$CURRENT" ]] && basename "$(readlink -f "$CURRENT")" || echo ""; }
+
+apply_theme() {
+    local name="$1" dir="$THEMES/$1" quiet="${2:-}"
+    [[ -f "$dir/theme.sh" ]] || { echo "Tema '$name' no existe. Disponibles: $(list_themes | xargs)" >&2; exit 1; }
+    # shellcheck source=/dev/null
+    source "$dir/theme.sh"
+
+    ln -sfn "$dir" "$CURRENT"
+
+    # fastfetch: config del tema
+    mkdir -p "$HOME/.config/fastfetch"
+    [[ -f "$dir/fastfetch.jsonc" ]] && ln -sfn "$CURRENT/fastfetch.jsonc" "$HOME/.config/fastfetch/config.jsonc"
+
+    # kitty: el kitty.conf hace include de current/kitty.conf → recargar instancias
+    pkill -USR1 -x kitty 2>/dev/null || true
+
+    # waybar: style.css importa current/waybar.css → recargar estilo
+    pkill -USR2 -x waybar 2>/dev/null || true
+
+    # hyprland: bordes
+    if command -v hyprctl >/dev/null && [[ -n "${HYPRLAND_INSTANCE_SIGNATURE:-}" ]]; then
+        hyprctl eval "hl.config({ general = { col = { active_border = ${HYPR_ACTIVE}, inactive_border = ${HYPR_INACTIVE} } } })" >/dev/null 2>&1 || true
+    fi
+
+    # fondo de pantalla (awww o swww)
+    local wp="$dir/${WALLPAPER}"
+    if [[ -f "$wp" ]]; then
+        local bin=""
+        command -v awww >/dev/null && bin=awww || { command -v swww >/dev/null && bin=swww; }
+        if [[ -n "$bin" ]]; then
+            pgrep -x "${bin}-daemon" >/dev/null || { "${bin}-daemon" >/dev/null 2>&1 & sleep 0.6; }
+            "$bin" img "$wp" --transition-type "${TRANSITION:-grow}" --transition-step 20 --transition-fps 60 >/dev/null 2>&1 || true
+        fi
+    fi
+
+    [[ -z "$quiet" ]] && command -v notify-send >/dev/null && \
+        notify-send -a "theme-switch" -i "$wp" "Tema aplicado" "${THEME_TITLE} — ${THEME_DESC}" || true
+    echo "✔ Tema: ${THEME_TITLE}"
+}
+
+rofi_menu() {
+    local cur idx names=()
+    cur="$(current_name)"
+    mapfile -t names < <(list_themes)
+    local sel=0
+    for i in "${!names[@]}"; do [[ "${names[$i]}" == "$cur" ]] && sel=$i; done
+    idx=$(for n in "${names[@]}"; do
+            ( source "$THEMES/$n/theme.sh"; mark=""; [[ "$n" == "$cur" ]] && mark="  ● activo"
+              printf '<b>%s</b>\n<span size="small" alpha="70%%">%s%s</span>\0icon\x1f%s|' \
+                  "$THEME_TITLE" "$THEME_DESC" "$mark" "$THEMES/$n/$WALLPAPER" )
+          done | rofi -dmenu -sep "|" -eh 2 -i -markup-rows -show-icons -format i -selected-row "$sel" -p "󰏘  Tema" \
+                 -theme "$HOME/.config/rofi/themes/theme-picker.rasi") || exit 0
+    [[ -n "$idx" ]] && apply_theme "${names[$idx]}"
+}
+
+case "${1:-}" in
+    "")            rofi_menu ;;
+    --list|-l)     list_themes ;;
+    --next|-n)     mapfile -t all < <(list_themes); cur="$(current_name)"; nxt="${all[0]}"
+                   for i in "${!all[@]}"; do [[ "${all[$i]}" == "$cur" ]] && nxt="${all[$(( (i + 1) % ${#all[@]} ))]}"; done
+                   apply_theme "$nxt" ;;
+    --restore|-r)  n="$(current_name)"; apply_theme "${n:-$DEFAULT_THEME}" quiet ;;
+    --help|-h)     sed -n '3,11p' "$0" ;;
+    *)             apply_theme "$1" ;;
+esac

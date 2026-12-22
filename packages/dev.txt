@@ -1,0 +1,98 @@
+# Desarrollo — ./install.sh --deps dev
+# Lo marcado con (nuevo) no estaba instalado; lo añadí para un entorno completo.
+
+# ── Editores e IDEs ────────────────────────────
+visual-studio-code-bin       # AUR · VS Code (extensiones en vscode-extensions.txt)
+intellij-idea-oss            # IDE para Java / Kotlin
+neovim                       # editor en terminal (LazyVim)
+kiro-ide                     # AUR · IDE con IA
+antigravity                  # AUR · IDE con IA
+postman-bin                  # AUR · probar APIs
+sqlitebrowser                # explorar bases SQLite
+
+# ── Git ────────────────────────────────────────
+git                          # control de versiones
+git-lfs                      # archivos grandes en git
+github-cli                   # gh: PRs, issues, repos
+lazygit                      # (nuevo) interfaz de git en terminal
+
+# ── Go ─────────────────────────────────────────
+go                           # compilador y toolchain
+gopls                        # (nuevo) language server
+delve                        # (nuevo) debugger
+golangci-lint                # (nuevo) linter
+
+# ── Java ───────────────────────────────────────
+jdk21-openjdk                # JDK 21 (LTS)
+jdk17-openjdk                # JDK 17 (LTS)
+maven                        # (nuevo) build / dependencias
+gradle                       # (nuevo) build / dependencias
+
+# ── Node · TypeScript · Angular ────────────────
+nodejs                       # runtime JavaScript
+npm                          # gestor de paquetes
+pnpm                         # gestor de paquetes rápido
+typescript                   # (nuevo) compilador tsc · Angular CLI va en npm-global.txt
+
+# ── Python ─────────────────────────────────────
+python                       # intérprete
+python-pip                   # gestor de paquetes
+uv                           # (nuevo) entornos y paquetes muy rápido
+python-virtualenv            # (nuevo) entornos virtuales
+pyright                      # (nuevo) language server / type checker
+python-numpy                 # cálculo numérico
+
+# ── R ──────────────────────────────────────────
+r                            # lenguaje R
+gcc-fortran                  # (nuevo) compilar paquetes de CRAN
+rstudio-desktop-bin          # AUR · IDE para R
+
+# ── C / C++ / Rust ─────────────────────────────
+base-devel                   # gcc, make y herramientas de compilación
+clang                        # compilador C/C++ y clangd
+cmake                        # sistema de build
+ninja                        # build rápido
+rust                         # compilador Rust y cargo
+
+# ── Flutter / Android / .NET ───────────────────
+flutter-bin                  # AUR · SDK de Flutter
+android-sdk                  # AUR · SDK de Android
+android-sdk-platform-tools   # AUR · adb, fastboot
+android-sdk-build-tools      # AUR · herramientas de build
+android-sdk-cmdline-tools-latest  # AUR · sdkmanager
+android-platform             # AUR · plataforma Android
+android-udev                 # permisos USB para dispositivos
+dotnet-runtime               # runtime .NET
+
+# ── Contenedores · Cloud · DevOps ──────────────
+docker                       # contenedores
+docker-buildx                # builds multi-plataforma
+docker-compose               # orquestar contenedores
+lazydocker                   # (nuevo) interfaz de docker en terminal
+kubectl                      # cliente de Kubernetes
+minikube                     # Kubernetes local
+helm                         # paquetes de Kubernetes
+terraform                    # infraestructura como código
+ansible                      # automatización
+tailscale                    # VPN mesh
+
+# ── IA local ───────────────────────────────────
+ollama                       # modelos de lenguaje locales
+
+# ── Utilidades de terminal ─────────────────────
+ripgrep                      # rg: búsqueda rápida en archivos
+fd                           # find moderno
+fzf                          # buscador difuso
+bat                          # cat con resaltado
+eza                          # ls moderno
+lsd                          # ls con iconos
+zoxide                       # cd inteligente (z)
+yazi                         # explorador de archivos en terminal
+glow                         # leer markdown en terminal
+gum                          # componentes para scripts de shell
+wget                         # descargas
+openssh                      # ssh
+openbsd-netcat               # nc
+7zip                         # comprimir/extraer
+unzip                        # zip
+unrar                        # rar

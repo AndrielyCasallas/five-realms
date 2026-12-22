@@ -1,0 +1,2 @@
+# Paquetes globales de npm (se instalan en ~/.local, sin sudo) — ./install.sh --deps dev
+@angular/cli                 # ng: crear y servir proyectos Angular

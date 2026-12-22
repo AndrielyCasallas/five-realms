@@ -1,0 +1,36 @@
+// VERDANT // JADE PROTOCOL — fastfetch
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/themes/current/logo.txt",
+    "padding": { "top": 1, "left": 1, "right": 3 },
+    "color": { "1": "#5f8a72", "2": "#2fbf71", "3": "#8fe3b0" }
+  },
+  "display": {
+    "separator": " ",
+    "color": { "keys": "#2fbf71", "output": "#d6eedf", "separator": "#2f5a44" },
+    "key": { "width": 12 }
+  },
+  "modules": [
+    "break",
+    { "type": "custom", "format": "\u001b[38;2;47;90;68m┌───────── \u001b[1;38;2;143;227;176m VERDANT \u001b[0;38;2;47;90;68m· \u001b[38;2;214;238;223mJADE PROTOCOL \u001b[38;2;47;90;68m──────────┐" },
+    { "type": "title", "key": "│ 󰮯 HOST", "format": "{user-name}\u001b[38;2;47;90;68m@\u001b[38;2;143;227;176m{host-name}" },
+    { "type": "custom", "format": "\u001b[38;2;47;90;68m├────────────── \u001b[38;2;47;191;113m❖ ROOTS ❖\u001b[38;2;47;90;68m ────────────────────┤" },
+    { "type": "os",       "key": "│ 󰣇 OS" },
+    { "type": "kernel",   "key": "│  KERNEL" },
+    { "type": "uptime",   "key": "│ 󰔛 GROWTH" },
+    { "type": "packages", "key": "│ 󰏖 SEEDS" },
+    { "type": "shell",    "key": "│  SHELL" },
+    { "type": "wm",       "key": "│  WM" },
+    { "type": "terminal", "key": "│  TERM" },
+    { "type": "custom", "format": "\u001b[38;2;47;90;68m├────────────── \u001b[38;2;47;191;113m❖ CANOPY ❖\u001b[38;2;47;90;68m ───────────────────┤" },
+    { "type": "cpu",      "key": "│ 󰻠 TRUNK",   "format": "{name} ({cores-logical})" },
+    { "type": "gpu",      "key": "│ 󰍹 LEAVES", "format": "{name}" },
+    { "type": "memory",   "key": "│ 󰍛 SAP" },
+    { "type": "disk",     "key": "│ 󰋊 SOIL",    "folders": "/" },
+    { "type": "custom", "format": "\u001b[38;2;47;90;68m└─────────── \u001b[38;2;143;227;176mGROWTH SYNC · 1024 NODES\u001b[38;2;47;90;68m ────────┘" },
+    "break",
+    { "type": "colors", "symbol": "circle", "paddingLeft": 2 }
+  ]
+}

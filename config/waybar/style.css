@@ -1,0 +1,47 @@
+/* Colores del tema activo (los cambia theme-switch) */
+@import url("../themes/current/waybar.css");
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 14px;
+    border: none;
+}
+
+window#waybar { background: transparent; }
+
+/* Cápsulas */
+#workspaces, #window, #clock, #cpu, #memory, #disk, #bluetooth, #network,
+#pulseaudio, #battery, #tray, #custom-todo, #custom-notification, #custom-theme {
+    background: @bg;
+    color: @fg;
+    padding: 3px 12px;
+    margin: 4px 3px;
+    border-radius: 12px;
+    border: 1px solid @border;
+}
+
+#workspaces button { color: @muted; padding: 0 4px; }
+#workspaces button.active {
+    color: @accent;
+    background: @accent-bg;
+    border-radius: 8px;
+}
+
+#custom-theme {
+    color: @c-theme;
+    font-size: 16px;
+    padding: 3px 13px 3px 11px;
+}
+#custom-theme:hover { background: @accent-bg; border-color: @accent; }
+
+#window              { color: @accent; font-weight: bold; }
+#clock               { color: @c-clock; }
+#cpu                 { color: @c-cpu; }
+#memory              { color: @c-mem; }
+#disk                { color: @c-disk; }
+#bluetooth           { color: @c-bt; }
+#network             { color: @c-net; }
+#pulseaudio          { color: @c-audio; }
+#battery             { color: @c-bat; }
+#custom-todo         { color: @c-mem; }
+#custom-notification { color: @c-notif; font-size: 15px; }

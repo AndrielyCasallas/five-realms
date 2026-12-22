@@ -1,0 +1,42 @@
+window {
+    background-color: rgba(54, 54, 79, 0.56); /* Tono #36364f pero con 85% de transparencia */
+    border-radius: 10px;
+    border-style: solid; /* Corregido para que se vea el borde */
+    border-width: 1px;
+    border-color: rgba(156, 142, 122, 0.7);
+}
+
+#box {
+    /* Atributos de la caja que rodea los íconos */
+    padding: 10px;
+}
+
+#active {
+    /* Subraya el botón de la ventana actualmente activa */
+    border-bottom: solid 1px;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+button, image {
+    background: none;
+    border-style: none;
+    box-shadow: none;
+    color: #999;
+}
+
+button {
+    padding: 4px;
+    margin-left: 4px;
+    margin-right: 4px;
+    color: #eee;
+    font-size: 12px;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 2px;
+}
+
+button:focus {
+    box-shadow: none;
+}

@@ -1,0 +1,36 @@
+// SERAPH // DIVINE SYSTEM — fastfetch (morado tech divino)
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/themes/current/logo.txt",
+    "padding": { "top": 1, "left": 1, "right": 3 },
+    "color": { "1": "#6e4fa8", "2": "#cfb57a", "3": "#a58fd6" }
+  },
+  "display": {
+    "separator": " ",
+    "color": { "keys": "#a58fd6", "output": "#e4dcf2", "separator": "#5a4e75" },
+    "key": { "width": 12 }
+  },
+  "modules": [
+    "break",
+    { "type": "custom", "format": "\u001b[38;2;90;78;117m┌───────── \u001b[1;38;2;207;181;122m SERAPH \u001b[0;38;2;90;78;117m· \u001b[38;2;228;220;242mDIVINE SYSTEM \u001b[38;2;90;78;117m─────────┐" },
+    { "type": "title", "key": "│ 󰮯 HOST", "format": "{user-name}\u001b[38;2;90;78;117m@\u001b[38;2;207;181;122m{host-name}" },
+    { "type": "custom", "format": "\u001b[38;2;90;78;117m├────────────── \u001b[38;2;165;143;214m✧ SANCTUM ✧\u001b[38;2;90;78;117m ────────────────┤" },
+    { "type": "os",       "key": "│ 󰣇 OS" },
+    { "type": "kernel",   "key": "│  KERNEL" },
+    { "type": "uptime",   "key": "│ 󰔛 VIGIL" },
+    { "type": "packages", "key": "│ 󰏖 RELICS" },
+    { "type": "shell",    "key": "│  SHELL" },
+    { "type": "wm",       "key": "│  WM" },
+    { "type": "terminal", "key": "│  TERM" },
+    { "type": "custom", "format": "\u001b[38;2;90;78;117m├────────────── \u001b[38;2;165;143;214m✧ CHOIR ✧\u001b[38;2;90;78;117m ──────────────────┤" },
+    { "type": "cpu",      "key": "│ 󰻠 CORE",   "format": "{name} ({cores-logical})" },
+    { "type": "gpu",      "key": "│ 󰍹 VISION", "format": "{name}" },
+    { "type": "memory",   "key": "│ 󰍛 GRACE" },
+    { "type": "disk",     "key": "│ 󰋊 ARK",    "folders": "/" },
+    { "type": "custom", "format": "\u001b[38;2;90;78;117m└─────────── \u001b[38;2;207;181;122mLUX EX MACHINA · v7.77\u001b[38;2;90;78;117m ────────┘" },
+    "break",
+    { "type": "colors", "symbol": "circle", "paddingLeft": 2 }
+  ]
+}

@@ -1,0 +1,46 @@
+// ALUCARD // NO LIFE KING — fastfetch (tema rojo futurista)
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/themes/current/logo.txt",
+    "padding": { "top": 1, "left": 1, "right": 3 },
+    "color": {
+      "1": "#8b0016",   // abrigo / sombrero (carmesí)
+      "2": "#ff6a00",   // lentes naranja
+      "3": "#fff0f2",   // dientes
+      "4": "#ff1a3c",   // rojo sangre
+      "5": "#3a000a"    // sombra
+    }
+  },
+  "display": {
+    "separator": " ",
+    "color": {
+      "keys": "#ff1a3c",
+      "output": "#f0d6d8",
+      "separator": "#8b0016"
+    },
+    "key": { "width": 12 }
+  },
+  "modules": [
+    "break",
+    { "type": "custom", "format": "\u001b[38;2;255;26;60m╔═════════ \u001b[1;38;2;255;106;0m ALUCARD \u001b[0;38;2;255;26;60m// \u001b[38;2;240;214;216mNO LIFE KING \u001b[38;2;255;26;60m═════════╗" },
+    { "type": "title", "key": "║ 󰮯 USER", "format": "{user-name}\u001b[38;2;255;26;60m@\u001b[38;2;255;106;0m{host-name}" },
+    { "type": "custom", "format": "\u001b[38;2;255;26;60m╠══════════════ \u001b[38;2;139;0;22m◢◤ SYSTEM ◥◣\u001b[38;2;255;26;60m ════════════════╣" },
+    { "type": "os",       "key": "║ 󰣇 OS" },
+    { "type": "kernel",   "key": "║  KERNEL" },
+    { "type": "uptime",   "key": "║ 󱦟 AWAKE" },
+    { "type": "packages", "key": "║ 󰏖 PKGS" },
+    { "type": "shell",    "key": "║  SHELL" },
+    { "type": "wm",       "key": "║  WM" },
+    { "type": "terminal", "key": "║  TERM" },
+    { "type": "custom", "format": "\u001b[38;2;255;26;60m╠══════════════ \u001b[38;2;139;0;22m◢◤ ARSENAL ◥◣\u001b[38;2;255;26;60m ═══════════════╣" },
+    { "type": "cpu",      "key": "║ 󰻠 CASULL",  "format": "{name} ({cores-logical})" },
+    { "type": "gpu",      "key": "║ 󰍹 JACKAL",  "format": "{name}" },
+    { "type": "memory",   "key": "║ 󰍛 BLOOD" },
+    { "type": "disk",     "key": "║ 󰋊 COFFIN",  "folders": "/" },
+    { "type": "custom", "format": "\u001b[38;2;255;26;60m╚═══════ \u001b[38;2;139;0;22mCONTROL ART RESTRICTION LV.0\u001b[38;2;255;26;60m ═══════╝" },
+    "break",
+    { "type": "colors", "symbol": "circle", "paddingLeft": 2 }
+  ]
+}

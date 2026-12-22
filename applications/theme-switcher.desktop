@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Cambiar tema
+Comment=Cambia el tema completo (kitty, waybar, rofi, fastfetch, fondo)
+Exec=@HOME@/.local/bin/theme-switch
+Icon=preferences-desktop-theme
+Terminal=false
+Categories=Settings;
+Keywords=theme;tema;wallpaper;fondo;

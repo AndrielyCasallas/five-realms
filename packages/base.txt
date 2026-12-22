@@ -1,0 +1,66 @@
+# Escritorio base — ./install.sh --deps base
+
+# ── Hyprland ───────────────────────────────────
+hyprland                     # compositor Wayland (gestor de ventanas)
+hypridle                     # suspensión / bloqueo por inactividad
+hyprlock                     # pantalla de bloqueo
+hyprpaper                    # fondos (alternativa)
+awww                         # fondos animados con transiciones (lo usa theme-switch)
+xdg-desktop-portal-hyprland  # compartir pantalla, selector de archivos
+qt6-wayland                  # apps Qt en Wayland
+rose-pine-hyprcursor         # AUR · cursor
+
+# ── Barra, menús y notificaciones ──────────────
+waybar                       # barra superior
+swaync                       # centro de notificaciones
+libnotify                    # notify-send
+rofi                         # lanzador de apps y selector de temas
+wofi                         # lanzador alternativo (dock)
+nwg-dock-hyprland            # dock lateral
+nwg-look                     # temas GTK
+
+# ── Terminal y shell ───────────────────────────
+kitty                        # terminal
+fastfetch                    # info del sistema al abrir la terminal
+zsh                          # shell
+zsh-autosuggestions          # autocompletado tipo fish
+zsh-syntax-highlighting      # resaltado de comandos
+starship                     # prompt
+btop                         # monitor de recursos
+neovim                       # editor en terminal
+
+# ── Fuentes e iconos ───────────────────────────
+ttf-jetbrains-mono-nerd      # fuente principal (iconos Nerd)
+ttf-firacode-nerd            # fuente alternativa
+ttf-meslo-nerd-font-powerlevel10k  # AUR · fuente para p10k
+noto-fonts-cjk               # chino/japonés/coreano
+noto-fonts-emoji             # emojis
+otf-font-awesome             # iconos de waybar
+papirus-icon-theme           # iconos de apps
+
+# ── Audio, red y bluetooth ─────────────────────
+pipewire                     # servidor de audio
+pipewire-alsa                # compatibilidad ALSA
+pipewire-jack                # compatibilidad JACK
+pipewire-pulse               # compatibilidad PulseAudio
+wireplumber                  # gestor de sesión de pipewire
+pavucontrol                  # control de volumen
+networkmanager               # red / wifi
+bluez                        # bluetooth
+bluez-utils                  # bluetoothctl
+blueman                      # gestor gráfico de bluetooth
+
+# ── Utilidades del escritorio ──────────────────
+grim                         # capturas de pantalla
+slurp                        # seleccionar región para capturas
+wl-clipboard                 # portapapeles (wl-copy / wl-paste)
+brightnessctl                # brillo de pantalla
+playerctl                    # teclas multimedia (play, siguiente…)
+kanshi                       # perfiles de monitores
+thunar                       # explorador de archivos
+thunar-archive-plugin        # comprimir/extraer desde thunar
+xarchiver                    # gestor de archivos comprimidos
+mpv                          # reproductor de video
+jq                           # JSON en scripts (waybar, hyprctl)
+rsync                        # copias (instalador)
+python-pillow                # generar los fondos de los temas

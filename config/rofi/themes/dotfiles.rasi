@@ -1,0 +1,32 @@
+/* Launcher (rofi -show drun) — colores del tema activo de theme-switch */
+@import "~/.config/themes/current/rofi.rasi"
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: transparent;
+    text-color: @fg;
+}
+window {
+    width: 640px;
+    background-color: @bg;
+    border: 2px;
+    border-color: @border-c;
+    border-radius: 14px;
+    padding: 18px;
+}
+mainbox { spacing: 14px; children: [ inputbar, listview ]; }
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 10px;
+    padding: 10px 14px;
+    spacing: 10px;
+    children: [ prompt, entry ];
+}
+prompt { text-color: @accent; }
+entry { placeholder: "Buscar..."; placeholder-color: @muted; }
+listview { lines: 8; columns: 1; spacing: 4px; scrollbar: false; fixed-height: false; }
+element { padding: 8px 12px; border-radius: 10px; spacing: 12px; }
+element normal.normal, element alternate.normal { background-color: transparent; text-color: @fg; }
+element selected.normal { background-color: @accent; text-color: @accent-fg; }
+element-icon { size: 26px; text-color: inherit; }
+element-text { text-color: inherit; vertical-align: 0.5; }

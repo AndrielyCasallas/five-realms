@@ -1,0 +1,54 @@
+# Extensiones de VS Code — ./install.sh --deps dev
+aaron-bond.better-comments                 # Comentarios resaltados
+circlecodesolution.ccs-flutter-color       # Colores en Flutter
+cweijan.dbclient-jdbc                      # Cliente de BD (JDBC)
+cweijan.vscode-database-client2            # Cliente de bases de datos
+dart-code.dart-code                        # Dart
+dart-code.flutter                          # Flutter
+davidanson.vscode-markdownlint             # Linter de Markdown
+doggy8088.quicktype-refresh                # JSON → tipos
+elaverde.image-shelf                       # Imágenes en el editor
+felixangelov.bloc                          # Flutter BLoC
+github.vscode-github-actions               # GitHub Actions
+golang.go                                  # Go
+gruntfuggly.activitusbar                   # Barra de actividad
+hashicorp.terraform                        # Terraform
+icrawl.discord-vscode                      # Estado en Discord
+itsrennyman.snippets-photo-shoot           # Capturas de código
+jeroen-meijer.pubspec-assist               # Dependencias de Dart
+kevinrose.vsc-python-indent                # Indentación de Python
+mechatroner.rainbow-csv                    # CSV con colores
+mgesbert.python-path                       # Rutas de Python
+ms-azuretools.vscode-containers            # Docker / contenedores
+ms-python.debugpy                          # Debugger de Python
+ms-python.python                           # Python
+ms-python.vscode-pylance                   # Pylance
+ms-python.vscode-python-envs               # Entornos de Python
+ms-toolsai.jupyter                         # Jupyter
+ms-toolsai.jupyter-keymap                  # Atajos de Jupyter
+ms-toolsai.jupyter-renderers               # Gráficos de Jupyter
+ms-toolsai.vscode-jupyter-cell-tags        # Tags de celdas
+ms-toolsai.vscode-jupyter-slideshow        # Slides de Jupyter
+ms-vscode-remote.remote-containers         # Dev Containers
+ms-vscode-remote.remote-ssh                # Remote SSH
+ms-vscode-remote.remote-ssh-edit           # Editar config SSH
+ms-vscode.cmake-tools                      # CMake
+ms-vscode.cpp-devtools                     # C++ devtools
+ms-vscode.cpptools                         # C/C++
+ms-vscode.cpptools-extension-pack          # Pack C/C++
+ms-vscode.cpptools-themes                  # Temas C++
+ms-vscode.remote-explorer                  # Explorador remoto
+ms-vscode.vscode-typescript-next           # TypeScript nightly
+nash.awesome-flutter-snippets              # Snippets de Flutter
+pkief.material-icon-theme                  # Iconos Material
+rangav.vscode-thunder-client               # Cliente REST
+ritwickdey.liveserver                      # Live Server
+tal7aouy.rainbow-bracket                   # Llaves de colores
+teabyii.ayu                                # Tema Ayu
+tyriar.lorem-ipsum                         # Lorem ipsum
+usernamehw.errorlens                       # Errores en línea
+vscjava.vscode-gradle                      # Gradle
+zainchen.json                              # JSON
+angular.ng-template                        # (nuevo) Angular Language Service
+vscjava.vscode-java-pack                   # (nuevo) Java
+reditorsupport.r                           # (nuevo) R

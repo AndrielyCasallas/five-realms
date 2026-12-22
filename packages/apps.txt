@@ -1,0 +1,31 @@
+# Aplicaciones — ./install.sh --deps apps
+
+# ── Música y multimedia ────────────────────────
+spotify-launcher             # Spotify oficial (tú usas spotify-adblock de AUR)
+ytermusic-bin                # AUR · YouTube Music en terminal
+youtube-music-cli-bin        # AUR · YouTube Music en terminal
+mpv                          # reproductor de video
+obs-studio                   # grabar / transmitir
+shotcut                      # editor de video
+audacity                     # editor de audio
+
+# ── Comunicación ───────────────────────────────
+discord                      # chat
+telegram-desktop             # chat
+teams-for-linux              # AUR · Microsoft Teams
+
+# ── Productividad ──────────────────────────────
+firefox                      # navegador
+obsidian                     # notas en markdown
+onlyoffice-bin               # AUR · suite ofimática
+super-productivity           # tareas y pomodoro
+localsend-bin                # AUR · pasar archivos al celular
+
+# ── Diseño ─────────────────────────────────────
+gimp                         # edición de imágenes
+inkscape                     # gráficos vectoriales
+
+# ── Juegos ─────────────────────────────────────
+steam                        # Steam
+heroic-games-launcher-bin    # AUR · Epic / GOG
+prismlauncher                # Minecraft

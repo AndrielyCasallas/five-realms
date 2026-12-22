@@ -1,0 +1,17 @@
+/* Seraph — morado tech divino */
+@define-color bg      rgba(14, 10, 23, 0.72);
+@define-color fg      #e4dcf2;
+@define-color border  rgba(165, 143, 214, 0.28);
+@define-color muted   #5a4e75;
+@define-color accent  #a58fd6;
+@define-color accent-bg rgba(165, 143, 214, 0.16);
+@define-color c-clock #cfb57a;
+@define-color c-cpu   #c0afe6;
+@define-color c-mem   #a58fd6;
+@define-color c-disk  #8f9fd6;
+@define-color c-bt    #aab7e6;
+@define-color c-net   #d6cde6;
+@define-color c-bat   #9cbf9a;
+@define-color c-audio #c0afe6;
+@define-color c-notif #cfb57a;
+@define-color c-theme #cfb57a;

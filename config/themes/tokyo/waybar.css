@@ -1,0 +1,17 @@
+/* Tokyo Night — azul y lila */
+@define-color bg      rgba(26, 27, 38, 0.65);
+@define-color fg      #c0caf5;
+@define-color border  rgba(187, 154, 247, 0.2);
+@define-color muted   #565f89;
+@define-color accent  #bb9af7;
+@define-color accent-bg rgba(187, 154, 247, 0.15);
+@define-color c-clock #7aa2f7;
+@define-color c-cpu   #f7768e;
+@define-color c-mem   #e0af68;
+@define-color c-disk  #bb9af7;
+@define-color c-bt    #2ac3de;
+@define-color c-net   #b4f9f8;
+@define-color c-bat   #9ece6a;
+@define-color c-audio #bb9af7;
+@define-color c-notif #ff9e64;
+@define-color c-theme #bb9af7;

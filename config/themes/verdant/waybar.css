@@ -1,0 +1,17 @@
+/* Verdant — verde jade */
+@define-color bg      rgba(6, 18, 13, 0.72);
+@define-color fg      #d6eedf;
+@define-color border  rgba(47, 191, 113, 0.32);
+@define-color muted   #3f6a54;
+@define-color accent  #2fbf71;
+@define-color accent-bg rgba(47, 191, 113, 0.16);
+@define-color c-clock #8fe3b0;
+@define-color c-cpu   #2fbf71;
+@define-color c-mem   #5cc8a8;
+@define-color c-disk  #8fe3b0;
+@define-color c-bt    #4fa6c8;
+@define-color c-net   #d6eedf;
+@define-color c-bat   #2fbf71;
+@define-color c-audio #5cc8a8;
+@define-color c-notif #d8c060;
+@define-color c-theme #2fbf71;

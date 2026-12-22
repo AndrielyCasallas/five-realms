@@ -1,0 +1,9 @@
+/* Selector de temas (theme-switch) — muestra el fondo de cada tema */
+@import "~/.config/rofi/themes/dotfiles.rasi"
+
+window { width: 1500px; }
+listview { lines: 1; columns: 5; flow: horizontal; spacing: 12px; }
+element { orientation: vertical; padding: 10px; spacing: 8px; border: 1px; border-color: @bg-alt; }
+element selected.normal { border-color: @border-c; }
+element-icon { size: 250px; border-radius: 8px; }
+element-text { horizontal-align: 0.5; }

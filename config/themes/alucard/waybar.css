@@ -1,0 +1,17 @@
+/* Alucard */
+@define-color bg      rgba(10, 0, 2, 0.72);
+@define-color fg      #f0d6d8;
+@define-color border  rgba(255, 26, 60, 0.40);
+@define-color muted   #6a2a34;
+@define-color accent  #ff1a3c;
+@define-color accent-bg rgba(255, 26, 60, 0.18);
+@define-color c-clock #ff1a3c;
+@define-color c-cpu   #ff5470;
+@define-color c-mem   #ff8c1a;
+@define-color c-disk  #ff2a8a;
+@define-color c-bt    #ff9c9c;
+@define-color c-net   #f0d6d8;
+@define-color c-bat   #ff8c1a;
+@define-color c-audio #ff5470;
+@define-color c-notif #ff6a00;
+@define-color c-theme #ff1a3c;

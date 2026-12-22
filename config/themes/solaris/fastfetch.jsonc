@@ -1,0 +1,36 @@
+// SOLARIS // AMBER CORE — fastfetch
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/themes/current/logo.txt",
+    "padding": { "top": 1, "left": 1, "right": 3 },
+    "color": { "1": "#ff9f1c", "2": "#1f1808", "3": "#f5c400" }
+  },
+  "display": {
+    "separator": " ",
+    "color": { "keys": "#f5c400", "output": "#f4ead2", "separator": "#6a5a30" },
+    "key": { "width": 12 }
+  },
+  "modules": [
+    "break",
+    { "type": "custom", "format": "\u001b[38;2;106;90;48m┌───────── \u001b[1;38;2;255;224;138m SOLARIS \u001b[0;38;2;106;90;48m· \u001b[38;2;244;234;210mAMBER CORE \u001b[38;2;106;90;48m─────────────┐" },
+    { "type": "title", "key": "│ 󰮯 HOST", "format": "{user-name}\u001b[38;2;106;90;48m@\u001b[38;2;255;224;138m{host-name}" },
+    { "type": "custom", "format": "\u001b[38;2;106;90;48m├────────────── \u001b[38;2;245;196;0m◆ ORBIT ◆\u001b[38;2;106;90;48m ────────────────────┤" },
+    { "type": "os",       "key": "│ 󰣇 OS" },
+    { "type": "kernel",   "key": "│  KERNEL" },
+    { "type": "uptime",   "key": "│ 󰔛 ORBIT" },
+    { "type": "packages", "key": "│ 󰏖 CARGO" },
+    { "type": "shell",    "key": "│  SHELL" },
+    { "type": "wm",       "key": "│  WM" },
+    { "type": "terminal", "key": "│  TERM" },
+    { "type": "custom", "format": "\u001b[38;2;106;90;48m├────────────── \u001b[38;2;245;196;0m◆ REACTOR ◆\u001b[38;2;106;90;48m ──────────────────┤" },
+    { "type": "cpu",      "key": "│ 󰻠 FUSION",   "format": "{name} ({cores-logical})" },
+    { "type": "gpu",      "key": "│ 󰍹 PHOTON", "format": "{name}" },
+    { "type": "memory",   "key": "│ 󰍛 PLASMA" },
+    { "type": "disk",     "key": "│ 󰋊 MASS",    "folders": "/" },
+    { "type": "custom", "format": "\u001b[38;2;106;90;48m└─────────── \u001b[38;2;255;224;138mCORONA 5778K · ECLIPSE\u001b[38;2;106;90;48m ──────────┘" },
+    "break",
+    { "type": "colors", "symbol": "circle", "paddingLeft": 2 }
+  ]
+}

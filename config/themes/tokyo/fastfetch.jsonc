@@ -1,0 +1,36 @@
+// TOKYO NIGHT // 東京 — fastfetch
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/themes/current/logo.txt",
+    "padding": { "top": 1, "left": 1, "right": 3 },
+    "color": { "1": "#f7768e", "2": "#7dcfff", "3": "#7aa2f7", "4": "#c0caf5", "5": "#3b4261" }
+  },
+  "display": {
+    "separator": " ",
+    "color": { "keys": "#7aa2f7", "output": "#c0caf5", "separator": "#3b4261" },
+    "key": { "width": 12 }
+  },
+  "modules": [
+    "break",
+    { "type": "custom", "format": "\u001b[38;2;59;66;97m┌───────── \u001b[1;38;2;187;154;247m TOKYO NIGHT \u001b[0;38;2;59;66;97m· \u001b[38;2;192;202;245m東京 \u001b[38;2;59;66;97m─────────────────┐" },
+    { "type": "title", "key": "│ 󰮯 HOST", "format": "{user-name}\u001b[38;2;59;66;97m@\u001b[38;2;187;154;247m{host-name}" },
+    { "type": "custom", "format": "\u001b[38;2;59;66;97m├────────────── \u001b[38;2;125;207;255m◈ SHINJUKU ◈\u001b[38;2;59;66;97m ───────────────────┤" },
+    { "type": "os",       "key": "│ 󰣇 OS" },
+    { "type": "kernel",   "key": "│  KERNEL" },
+    { "type": "uptime",   "key": "│ 󰔛 AWAKE" },
+    { "type": "packages", "key": "│ 󰏖 PKGS" },
+    { "type": "shell",    "key": "│  SHELL" },
+    { "type": "wm",       "key": "│  WM" },
+    { "type": "terminal", "key": "│  TERM" },
+    { "type": "custom", "format": "\u001b[38;2;59;66;97m├────────────── \u001b[38;2;125;207;255m◈ SHIBUYA ◈\u001b[38;2;59;66;97m ────────────────────┤" },
+    { "type": "cpu",      "key": "│ 󰻠 CPU",   "format": "{name} ({cores-logical})" },
+    { "type": "gpu",      "key": "│ 󰍹 GPU", "format": "{name}" },
+    { "type": "memory",   "key": "│ 󰍛 RAM" },
+    { "type": "disk",     "key": "│ 󰋊 DISK",    "folders": "/" },
+    { "type": "custom", "format": "\u001b[38;2;59;66;97m└─────────── \u001b[38;2;187;154;247m02:47 · RAIN 92% · 35.67°N\u001b[38;2;59;66;97m ────────┘" },
+    "break",
+    { "type": "colors", "symbol": "circle", "paddingLeft": 2 }
+  ]
+}

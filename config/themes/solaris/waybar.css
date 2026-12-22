@@ -1,0 +1,17 @@
+/* Solaris — amarillo ámbar */
+@define-color bg      rgba(15, 12, 5, 0.74);
+@define-color fg      #f4ead2;
+@define-color border  rgba(245, 196, 0, 0.32);
+@define-color muted   #6a5a30;
+@define-color accent  #f5c400;
+@define-color accent-bg rgba(245, 196, 0, 0.16);
+@define-color c-clock #f5c400;
+@define-color c-cpu   #ff9f1c;
+@define-color c-mem   #ffe08a;
+@define-color c-disk  #f5c400;
+@define-color c-bt    #92bcd8;
+@define-color c-net   #f4ead2;
+@define-color c-bat   #c8dc80;
+@define-color c-audio #ffc070;
+@define-color c-notif #ff9f1c;
+@define-color c-theme #f5c400;
